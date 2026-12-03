@@ -10,7 +10,7 @@ I'm currently:
 Previously:
 
 - Co-founded **StratIQ**, owning backend engineering, API integrations, database architecture, AI products, CRM operations, and workflow automation.
-- Contributed to open-source projects including [PipesHub AI](https://github.com/pipeshub-ai/pipeshub-ai) and [Vercel Streamdown](https://github.com/vercel/streamdown), with two merged PRs at PipesHub AI.
+- Contributed to open-source projects including [PipesHub AI](https://github.com/pipeshub-ai/pipeshub-ai) and [Vercel Streamdown](https://github.com/vercel/streamdown).
 - Served as **Vice President of the IEI Student Chapter**, leading technical initiatives and organizing events.
 
 <p align="center">
