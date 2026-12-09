@@ -2,8 +2,8 @@ Hey 👋 I'm Deepan
 
 I'm currently:
 
-- Building **KiteHut** — a local-first code intelligence engine for AI-assisted development.
-- Building **Tratepra** — an AI-powered platform for trend discovery, research, and semantic analysis.
+- Building **KiteHut** - a local-first code intelligence engine for AI-assisted development.
+- Building **Tratepra** - an AI-powered platform for trend discovery, research, and semantic analysis.
 - Freelancing as a **Full-Stack Developer**, turning client requirements into production-ready solutions.
 
 Previously:
