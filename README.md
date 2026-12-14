@@ -1,28 +1,24 @@
-Hey 👋 I'm Deepan
+Hey, I'm Deepan 👋
 
-I'm currently:
+/Building intelligent systems, Al agents & software.
 
-- Building **KiteHut** - a local-first code intelligence engine for AI-assisted development.
-- Building **Tratepra** - an AI-powered platform for trend discovery, research, and semantic analysis.
-- Freelancing as a **Full-Stack Developer**, turning client requirements into production-ready solutions.
+**Currently:**
+- **/KiteHut** - Local-first code intelligence for AI-assisted development.
+- **/Tratepra** - AI-powered micro-trend discovery and research intelligence.
 
-Previously:
+**Prev:**
+- /Co-founded **StratIQ** - Built AI products and engineering automation solutions.
 
-- Co-founded **StratIQ**, owning backend engineering, API integrations, database architecture, AI products, CRM operations, and workflow automation.
-- Contributed to open-source projects including [PipesHub AI](https://github.com/pipeshub-ai/pipeshub-ai) and [Vercel Streamdown](https://github.com/vercel/streamdown).
-- Served as **Vice President of the IEI Student Chapter**, leading technical initiatives and organizing events.
+**Other:**
+- /Exploring open-source projects, solving real-world issues, and contributing to developer tools.
 
 <p align="center">
   <img src="https://i.imgur.com/1ZvVkDc.gif" width="256" alt="Animated developer GIF" />
 </p>
 
-<table width="100%">
-<tr>
-<td align="right">
-<a href="https://github.com/DeepanB15">GitHub</a> ·
-<a href="https://linkedin.com/in/deepanb">LinkedIn</a> ·
-<a href="https://deepanb15.vercel.app">Portfolio</a> ·
-<a href="mailto:deepan.b.150706@gmail.com">Email</a>
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://github.com/DeepanB15">GitHub</a> ·
+  <a href="https://linkedin.com/in/deepanb">LinkedIn</a> ·
+  <a href="https://deepanb15.vercel.app">Portfolio</a> ·
+  <a href="mailto:deepan.b.150706@gmail.com">Email</a>
+</p>
